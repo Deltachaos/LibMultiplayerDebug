@@ -1,0 +1,13 @@
+## Interface: 11508, 11509, 16001, 20506, 30405, 38002, 40402, 50504, 120100, 120105, 120107
+## Title: LibMultiplayer Debug
+## Notes: Two-client commands and self-test for LibMultiplayer
+## Author: LibMultiplayer
+## Version: 1.0.0
+## SavedVariables: LibMultiplayerDebugDB
+
+LibStub/LibStub.lua
+LibDeflate/lib.xml
+LibSerialize/lib.xml
+LibCrypto/lib.xml
+LibMultiplayer/lib.xml
+Main.lua
